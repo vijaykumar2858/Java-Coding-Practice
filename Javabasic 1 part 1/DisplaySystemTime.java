@@ -1,0 +1,8 @@
+// Write a Java program to display system time. 
+
+public class DisplaySystemTime {
+       public static void main(String[] args) {
+              // Display the current date and time using System.currentTimeMillis()
+              System.out.format("\nCurrent Date time: %tc%n\n", System.currentTimeMillis());
+       }
+}
